@@ -173,7 +173,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const email = document.getElementById('email').value.trim();
         const comment = messageInput.value.trim();
         const consent = document.getElementById('consent').checked;
-        const accessKey = orderForm.querySelector('input[name="access_key"]').value;
 
         if (!name || !profession || !email || !consent) {
             showStatus('Veuillez remplir tous les champs obligatoires.', 'error');
@@ -184,52 +183,27 @@ document.addEventListener('DOMContentLoaded', () => {
         submitBtn.classList.add('loading');
         submitBtn.disabled = true;
 
-        // Check if Web3Forms Access Key is set to default
-        if (accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY_HERE') {
-            // Fallback mode: Trigger direct email client with pre-filled fields
-            setTimeout(() => {
-                const subject = encodeURIComponent("Commande - Outil Audit Financier Excel");
-                const body = encodeURIComponent(
-                    `Bonjour,\n\n` +
-                    `Je souhaite commander l'outil d'Audit Financier Excel SYSCOHADA.\n\n` +
-                    `Détails du client :\n` +
-                    `- Nom complet : ${name}\n` +
-                    `- Profession / Cabinet : ${profession}\n` +
-                    `- Adresse E-mail : ${email}\n\n` +
-                    `Commentaire libre :\n${comment || "Aucun commentaire supplémentaire."}\n\n` +
-                    `Merci de me recontacter pour finaliser l'envoi.`
-                );
-
-                // Open mailto link
-                window.location.href = `mailto:adjoumbissi@gmail.com?subject=${subject}&body=${body}`;
-
-                submitBtn.classList.remove('loading');
-                submitBtn.disabled = false;
-                
-                showStatus('Le formulaire a été préparé pour votre client de messagerie. Si votre client ne s\'est pas ouvert automatiquement, veuillez nous contacter directement à adjoumbissi@gmail.com ou via WhatsApp.', 'success');
-            }, 800);
-            return;
-        }
-
-        // Web3Forms API submission
+        // FormSubmit.co API submission
         try {
-            const formData = new FormData(orderForm);
-            
-            // Adjust fields for Web3Forms structure
-            formData.append("Nom du client", name);
-            formData.append("Profession / Cabinet", profession);
-            formData.append("Adresse E-mail", email);
-            formData.append("Commentaires", comment);
-
-            const response = await fetch('https://api.web3forms.com/submit', {
+            const response = await fetch('https://formsubmit.co/ajax/adjoumbissi@gmail.com', {
                 method: 'POST',
-                body: formData
+                headers: { 
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                    "Nom Complet": name,
+                    "Profession / Cabinet": profession,
+                    "Adresse E-mail": email,
+                    "Commentaire / Message": comment || "Aucun commentaire.",
+                    "_subject": "Nouvelle Commande - Outil Audit Financier SYSCOHADA"
+                })
             });
 
             const result = await response.json();
 
-            if (response.status === 200 || result.success) {
-                showStatus('Votre commande a bien été enregistrée ! Nous allons vous recontacter par e-mail sous peu.', 'success');
+            if (response.ok && (result.success === 'true' || result.success === true)) {
+                showStatus('Votre commande a bien été envoyée ! Veuillez vérifier votre boîte mail adjoumbissi@gmail.com (y compris vos spams) pour valider le mail d\'activation de FormSubmit (requis uniquement la première fois).', 'success');
                 orderForm.reset();
                 updateWhatsAppLink(); // reset whatsapp text
             } else {
@@ -238,7 +212,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } catch (error) {
             console.error('Submission error:', error);
             
-            // Ultimate fallback to mailto on API failure
+            // Fallback to mailto on API failure
             const subject = encodeURIComponent("Commande - Outil Audit Financier Excel");
             const body = encodeURIComponent(
                 `Bonjour,\n\n` +
@@ -252,7 +226,7 @@ document.addEventListener('DOMContentLoaded', () => {
             
             window.location.href = `mailto:adjoumbissi@gmail.com?subject=${subject}&body=${body}`;
             
-            showStatus('Envoi via le serveur impossible. Votre logiciel de messagerie a été ouvert avec les informations pré-remplies. Vous pouvez également cliquer sur le bouton WhatsApp pour valider instantanément.', 'success');
+            showStatus('L\'envoi automatique a échoué. Votre client de messagerie a été ouvert avec les informations pré-remplies. Vous pouvez également cliquer sur le bouton WhatsApp pour commander directement.', 'success');
         } finally {
             submitBtn.classList.remove('loading');
             submitBtn.disabled = false;
