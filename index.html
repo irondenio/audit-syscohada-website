@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Audit Financier Excel — Référentiel SYSCOHADA Révisé | Outil Professionnel</title>
+    <meta name="description" content="Découvrez le classeur Excel ultime d'Audit Financier sous le référentiel SYSCOHADA Révisé. Conçu pour les experts-comptables et auditeurs. 160 feuilles interconnectées pour automatiser vos travaux de A à Z.">
+    <meta name="keywords" content="audit financier, excel, syscohada revise, plan comptable ohada, expert comptable, commissaire aux comptes, bilan comptable, sig, caf, balance comptable">
+    <meta name="author" content="SYSCOHADA Audit Tool">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Audit Financier Excel — Référentiel SYSCOHADA Révisé">
+    <meta property="og:description" content="Automatisez vos travaux d'audit financier de A à Z avec notre classeur de 160 feuilles interconnectées. Conforme Acte Uniforme OHADA.">
+    <meta property="og:image" content="assets/mascot.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Audit Financier Excel — Référentiel SYSCOHADA Révisé">
+    <meta property="twitter:description" content="Découvrez le classeur Excel ultime d'Audit Financier sous le référentiel SYSCOHADA Révisé. 160 feuilles interconnectées.">
+    <meta property="twitter:image" content="assets/mascot.png">
+
+    <!-- Web App Manifest / Theme Color -->
+    <meta name="theme-color" content="#4f46e5">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="header">
+        <div class="container navbar-container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-calculator-combined"></i></span>
+                <span class="logo-text">SYSCOHADA<span>Audit</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#features" class="nav-link">Avantages</a>
+                <a href="#cycles" class="nav-link">Cycles d'Audit</a>
+                <a href="#guide" class="nav-link">Guide</a>
+                <a href="#correspondence" class="nav-link">Transition PCG</a>
+                <a href="#pricing" class="nav-link">Tarifs</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#order" class="btn btn-sm btn-primary">Commander</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Menu principal">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-background">
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+        </div>
+        
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge"><span class="badge-dot"></span> SYSCOHADA Révisé — v2.0</div>
+                <h1 class="hero-title">Automatisez vos travaux d'<strong>Audit Financier</strong> avec la puissance d'Excel</h1>
+                <p class="hero-subtitle">Le classeur de référence pour les Experts-Comptables, DAF et Auditeurs en zone Franc CFA. 160 feuilles de calcul intelligentes et interconnectées pour une productivité démultipliée.</p>
+                
+                <div class="hero-ctas">
+                    <a href="#order" class="btn btn-lg btn-primary"><i class="fa-solid fa-cart-shopping"></i> Obtenir l'outil</a>
+                    <a href="#guide" class="btn btn-lg btn-secondary"><i class="fa-solid fa-circle-play"></i> Guide pratique</a>
+                </div>
+                
+                <!-- Quick stats -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">160</span>
+                        <span class="stat-label">Feuilles de calcul</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Conforme OHADA</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">0</span>
+                        <span class="stat-label">Ressaisie manuelle</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="glass-card mascot-card">
+                    <div class="mascot-wrapper">
+                        <img src="assets/mascot.png" alt="Mascotte Expert SYSCOHADA Audit" class="mascot-img">
+                    </div>
+                    <div class="mascot-tag">
+                        <span class="tag-title"><i class="fa-solid fa-circle-check text-success"></i> Recommandé par les pros</span>
+                        <span class="tag-desc">Validé sur le terrain dans 17 pays d'Afrique subsaharienne.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Advantages -->
+    <section class="section section-alt" id="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Pourquoi cet outil est indispensable ?</h2>
+                <p class="section-desc">Gagnez un temps précieux lors de vos missions d'audit grâce à une conception optimisée pour les professionnels du chiffre.</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <!-- Advantage 1 -->
+                <div class="card glass-card hover-lift">
+                    <div class="card-icon icon-primary">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="card-title">Zéro ressaisie fastidieuse</h3>
+                    <p class="card-text">Une balance comptable importée alimente instantanément toutes les 160 feuilles de calcul. Concentrez-vous sur l'analyse, pas sur la saisie.</p>
+                </div>
+                
+                <!-- Advantage 2 -->
+                <div class="card glass-card hover-lift">
+                    <div class="card-icon icon-success">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="card-title">Conformité OHADA Totale</h3>
+                    <p class="card-text">Totalement à jour du SYSCOHADA Révisé (2017/2018). Vos calculs et vos états financiers sont en totale conformité légale.</p>
+                </div>
+                
+                <!-- Advantage 3 -->
+                <div class="card glass-card hover-lift">
+                    <div class="card-icon icon-accent">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="card-title">États financiers automatiques</h3>
+                    <p class="card-text">Génération immédiate du Bilan (Actif/Passif), du Compte de résultat, des SIG et de la Capacité d'Autofinancement (CAF).</p>
+                </div>
+                
+                <!-- Advantage 4 -->
+                <div class="card glass-card hover-lift">
+                    <div class="card-icon icon-primary">
+                        <i class="fa-solid fa-folder-open"></i>
+                    </div>
+                    <h3 class="card-title">Dossiers Permanent & Annuel</h3>
+                    <p class="card-text">Gérez les statuts, contrats et organigrammes dans la section permanente, et centralisez l'analyse des risques dans la section annuelle.</p>
+                </div>
+                
+                <!-- Advantage 5 -->
+                <div class="card glass-card hover-lift">
+                    <div class="card-icon icon-success">
+                        <i class="fa-solid fa-arrows-spin"></i>
+                    </div>
+                    <h3 class="card-title">Revue de cycle intégrée</h3>
+                    <p class="card-text">Fiches de revue analytique par cycle d'audit (Immos, Stocks, Clients, Fournisseurs, CNPS, etc.) avec programmes de travail inclus.</p>
+                </div>
+                
+                <!-- Advantage 6 -->
+                <div class="card glass-card hover-lift">
+                    <div class="card-icon icon-accent">
+                        <i class="fa-solid fa-file-excel"></i>
+                    </div>
+                    <h3 class="card-title">Ruban Excel Personnalisé</h3>
+                    <p class="card-text">Une interface conviviale via un onglet dédié intégré au ruban de Microsoft Excel pour naviguer facilement d'un clic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audit Cycles Section -->
+    <section class="section" id="cycles">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Couverture Complète par Cycles d'Audit</h2>
+                <p class="section-desc">Chaque cycle dispose de sa propre feuille de revue (RevImo, RevStock...) pour documenter les diligences et centraliser les conclusions.</p>
+            </div>
+            
+            <div class="cycles-layout">
+                <!-- Cycles Selector (Left Tabs) -->
+                <div class="cycles-tabs">
+                    <button class="cycle-tab-btn active" data-cycle="imo">
+                        <span class="tab-icon"><i class="fa-solid fa-building"></i></span>
+                        <span class="tab-name">Immobilisations</span>
+                    </button>
+                    <button class="cycle-tab-btn" data-cycle="stock">
+                        <span class="tab-icon"><i class="fa-solid fa-boxes-stacked"></i></span>
+                        <span class="tab-name">Stocks & En-cours</span>
+                    </button>
+                    <button class="cycle-tab-btn" data-cycle="clts">
+                        <span class="tab-icon"><i class="fa-solid fa-users"></i></span>
+                        <span class="tab-name">Clients & Ventes</span>
+                    </button>
+                    <button class="cycle-tab-btn" data-cycle="frs">
+                        <span class="tab-icon"><i class="fa-solid fa-truck"></i></span>
+                        <span class="tab-name">Fournisseurs & Achats</span>
+                    </button>
+                    <button class="cycle-tab-btn" data-cycle="pers">
+                        <span class="tab-icon"><i class="fa-solid fa-user-tie"></i></span>
+                        <span class="tab-name">Personnel & Social</span>
+                    </button>
+                    <button class="cycle-tab-btn" data-cycle="impot">
+                        <span class="tab-icon"><i class="fa-solid fa-hand-holding-dollar"></i></span>
+                        <span class="tab-name">Impôts & Taxes</span>
+                    </button>
+                    <button class="cycle-tab-btn" data-cycle="treso">
+                        <span class="tab-icon"><i class="fa-solid fa-piggy-bank"></i></span>
+                        <span class="tab-name">Trésorerie & Finances</span>
+                    </button>
+                    <button class="cycle-tab-btn" data-cycle="autres">
+                        <span class="tab-icon"><i class="fa-solid fa-scale-balanced"></i></span>
+                        <span class="tab-name">Capital & Provisions</span>
+                    </button>
+                </div>
+                
+                <!-- Cycles Information Panel (Right Content) -->
+                <div class="cycles-content-panel glass-card">
+                    <!-- Cycle Imo -->
+                    <div class="cycle-pane active" id="pane-imo">
+                        <div class="pane-header">
+                            <span class="pane-badge">Feuille : RevImo</span>
+                            <h3 class="pane-title">Cycle Immobilisations</h3>
+                        </div>
+                        <p class="pane-desc">Contrôlez les actifs immobilisés physiques et financiers de l'entité et assurez-vous de leur existence légale et de leur correcte valorisation.</p>
+                        
+                        <div class="pane-details">
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-tags text-primary"></i> Comptes couverts</h4>
+                                <ul class="pane-list">
+                                    <li><strong>Classe 2 :</strong> 20 (Charges immos), 21 (Incorporelles), 22 (Terrains), 23 (Bâtiments), 24 (Matériels)</li>
+                                    <li><strong>Financier :</strong> 26 (Titres participation), 27 (Autres immos fin.)</li>
+                                    <li><strong>Ajustements :</strong> 28 & 29 (Amortissements et Dépréciations)</li>
+                                    <li><strong>Opérations :</strong> Classe 8 (81, 82 : Cessions et VCNE)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-circle-exclamation text-accent"></i> Risques majeurs couverts</h4>
+                                <ul class="pane-list text-warning">
+                                    <li><i class="fa-solid fa-circle-dot"></i> Immobilisations fictives ou non justifiées</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Amortissements insuffisants ou surévalués</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Omission d'enregistrement des cessions/sorties</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Confusion charges vs immobilisations</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Cycle Stock -->
+                    <div class="cycle-pane" id="pane-stock">
+                        <div class="pane-header">
+                            <span class="pane-badge">Feuille : RevStock</span>
+                            <h3 class="pane-title">Cycle Stocks & En-cours</h3>
+                        </div>
+                        <p class="pane-desc">Vérifiez la réalité physique des inventaires de clôture ainsi que le respect des méthodes d'évaluation conformes aux règles OHADA.</p>
+                        <div class="pane-details">
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-tags text-primary"></i> Comptes couverts</h4>
+                                <ul class="pane-list">
+                                    <li><strong>Classe 3 :</strong> 31 (Matières premières), 32 (Approvisionnements)</li>
+                                    <li><strong>Produits :</strong> 36 (Produits finis), 37 (Marchandises)</li>
+                                    <li><strong>Ajustements :</strong> 39 (Dépréciation des stocks)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-circle-exclamation text-accent"></i> Risques majeurs couverts</h4>
+                                <ul class="pane-list text-warning">
+                                    <li><i class="fa-solid fa-circle-dot"></i> Double comptabilisation ou stocks fictifs</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Erreur d'évaluation (coût moyen pondéré vs FIFO)</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Non-dépréciation des stocks obsolètes</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cycle Clts -->
+                    <div class="cycle-pane" id="pane-clts">
+                        <div class="pane-header">
+                            <span class="pane-badge">Feuille : RevCltsVentes</span>
+                            <h3 class="pane-title">Cycle Clients & Ventes</h3>
+                        </div>
+                        <p class="pane-desc">Assurez la réalité des ventes déclarées et la recouvrabilité effective du poste clients.</p>
+                        <div class="pane-details">
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-tags text-primary"></i> Comptes couverts</h4>
+                                <ul class="pane-list">
+                                    <li><strong>Tiers :</strong> 411 (Clients), 416 (Clients douteux), 418 (FNP)</li>
+                                    <li><strong>Ajustements :</strong> 491 (Dépréciations des comptes clients)</li>
+                                    <li><strong>Ventes :</strong> Classe 7 (701 : Ventes de marchandises, 702/706)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-circle-exclamation text-accent"></i> Risques majeurs couverts</h4>
+                                <ul class="pane-list text-warning">
+                                    <li><i class="fa-solid fa-circle-dot"></i> Créances fictives destinées à gonfler le résultat</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Sous-évaluation manifeste des provisions pour dépréciation</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Non-respect de la séparation des exercices (cut-off)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cycle Frs -->
+                    <div class="cycle-pane" id="pane-frs">
+                        <div class="pane-header">
+                            <span class="pane-badge">Feuille : RevFrsAchats</span>
+                            <h3 class="pane-title">Cycle Fournisseurs & Achats</h3>
+                        </div>
+                        <p class="pane-desc">Auditez l'exhaustivité des dettes fournisseurs enregistrées et le correct traitement comptable des charges.</p>
+                        <div class="pane-details">
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-tags text-primary"></i> Comptes couverts</h4>
+                                <ul class="pane-list">
+                                    <li><strong>Tiers :</strong> 401 (Fournisseurs), 408 (FNP), 409 (Avoirs à recevoir)</li>
+                                    <li><strong>Charges :</strong> Classe 6 (601 : Achats marchandises, 61-63 : Services ext.)</li>
+                                    <li><strong>Régularisation :</strong> 476 (Charges constatées d'avance)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-circle-exclamation text-accent"></i> Risques majeurs couverts</h4>
+                                <ul class="pane-list text-warning">
+                                    <li><i class="fa-solid fa-circle-dot"></i> Dissimulation volontaire ou omission de dettes</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Double comptabilisation de factures</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Rattachement erroné des charges de fin d'exercice</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cycle Pers -->
+                    <div class="cycle-pane" id="pane-pers">
+                        <div class="pane-header">
+                            <span class="pane-badge">Feuille : Revperson</span>
+                            <h3 class="pane-title">Cycle Personnel & Charges Sociales</h3>
+                        </div>
+                        <p class="pane-desc">Contrôlez la correcte comptabilisation des salaires, primes et charges CNPS conformément aux législations du pays.</p>
+                        <div class="pane-details">
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-tags text-primary"></i> Comptes couverts</h4>
+                                <ul class="pane-list">
+                                    <li><strong>Tiers :</strong> 42 (Personnel), 43 (CNPS / Organismes sociaux)</li>
+                                    <li><strong>Charges :</strong> Classe 6 (661-664 : Salaires, indemnités, CNPS)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-circle-exclamation text-accent"></i> Risques majeurs couverts</h4>
+                                <ul class="pane-list text-warning">
+                                    <li><i class="fa-solid fa-circle-dot"></i> Retards ou absence de déclarations CNPS/sociales</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Présence de "salariés fantômes" dans la base</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Omission des provisions pour congés payés</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cycle Impot -->
+                    <div class="cycle-pane" id="pane-impot">
+                        <div class="pane-header">
+                            <span class="pane-badge">Feuille : RevImpot</span>
+                            <h3 class="pane-title">Cycle Fiscalité (Impôts & Taxes)</h3>
+                        </div>
+                        <p class="pane-desc">Évaluez l'adéquation de la provision fiscale (TVA, IS/IMF, retenues) et prévenez les risques de redressement fiscal.</p>
+                        <div class="pane-details">
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-tags text-primary"></i> Comptes couverts</h4>
+                                <ul class="pane-list">
+                                    <li><strong>Tiers :</strong> 441 (État - Impôts sur bénéfices), 442 (TVA), 444 (Impôts directs)</li>
+                                    <li><strong>TVA Déductible/Collectée :</strong> 4425 / 4421</li>
+                                    <li><strong>Impôt sur résultat :</strong> 891 (IS), 8912 (IMF - Impôt Minimum Forfaitaire)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-circle-exclamation text-accent"></i> Risques majeurs couverts</h4>
+                                <ul class="pane-list text-warning">
+                                    <li><i class="fa-solid fa-circle-dot"></i> Sous-déclaration d'impôts menant à des pénalités</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Erreurs de cadrage de TVA (Déductible vs Collectée)</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Non-respect des règles fiscales de déductibilité</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cycle Treso -->
+                    <div class="cycle-pane" id="pane-treso">
+                        <div class="pane-header">
+                            <span class="pane-badge">Feuille : RevFinanc</span>
+                            <h3 class="pane-title">Cycle Trésorerie, Emprunts & Finances</h3>
+                        </div>
+                        <p class="pane-desc">Vérifiez l'existence et l'évaluation de vos comptes bancaires, caisses et emprunts financiers.</p>
+                        <div class="pane-details">
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-tags text-primary"></i> Comptes couverts</h4>
+                                <ul class="pane-list">
+                                    <li><strong>Trésorerie :</strong> Classe 5 (52 : Banques, 55 : Instruments financiers, 566 : Caisse)</li>
+                                    <li><strong>Ressources :</strong> Classe 1 (15 : Provisions pour risques, 16 : Dettes financières, 17)</li>
+                                    <li><strong>Financier :</strong> 77 (Revenus financiers)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-circle-exclamation text-accent"></i> Risques majeurs couverts</h4>
+                                <ul class="pane-list text-warning">
+                                    <li><i class="fa-solid fa-circle-dot"></i> Détournement de fonds ou fraudes bancaires</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Emprunts bancaires ou lignes de crédit omis</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Écarts importants dans les rapprochements bancaires</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cycle Autres -->
+                    <div class="cycle-pane" id="pane-autres">
+                        <div class="pane-header">
+                            <span class="pane-badge">Feuille : RevContinuité / A1–A15</span>
+                            <h3 class="pane-title">Cycle Capital, Provisions & Continuité</h3>
+                        </div>
+                        <p class="pane-desc">Vérifiez la structure des capitaux propres et évaluez globalement le respect de la continuité d'exploitation.</p>
+                        <div class="pane-details">
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-tags text-primary"></i> Comptes couverts</h4>
+                                <ul class="pane-list">
+                                    <li><strong>Fonds propres :</strong> 101 (Capital social), 1041 (Réserve légale), 105 (Réserves)</li>
+                                    <li><strong>Résultat :</strong> 11 (Report à nouveau), 12 (Résultat net de l'exercice)</li>
+                                    <li><strong>Subventions :</strong> 13 (Subventions d'investissement)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-col">
+                                <h4><i class="fa-solid fa-circle-exclamation text-accent"></i> Risques majeurs couverts</h4>
+                                <ul class="pane-list text-warning">
+                                    <li><i class="fa-solid fa-circle-dot"></i> Affectation des résultats non conforme aux décisions d'AG</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Capitaux propres devenus inférieurs à la moitié du capital</li>
+                                    <li><i class="fa-solid fa-circle-dot"></i> Risque non documenté de cessation d'activité</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Steps Guide Section -->
+    <section class="section section-alt" id="guide">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Guide de Prise en Main Pas à Pas</h2>
+                <p class="section-desc">Apprenez à utiliser l'outil en 4 étapes simples et commencez à auditer immédiatement.</p>
+            </div>
+            
+            <div class="steps-grid">
+                <!-- Step 1 -->
+                <div class="step-card glass-card">
+                    <div class="step-num">01</div>
+                    <h3 class="step-title">Initialisation (Feuille GARDE)</h3>
+                    <p class="step-text">Renseignez les données fondamentales de votre mission : nom de l'entité auditée, date de clôture de l'exercice, référence du dossier de travail et nom de l'auditeur. Ces données alimentent tout le classeur.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="step-card glass-card">
+                    <div class="step-num">02</div>
+                    <h3 class="step-title">Import de la Balance (Feuille BALANCE)</h3>
+                    <p class="step-text">Exportez la balance générale (Comptes classes 1 à 8) de votre logiciel de comptabilité (Sage, Odoo, Cegid...) et copiez-la en cellule <strong>D11</strong>. Format : N° Compte | Libellé | Débit N | Crédit N | Débit N-1 | Crédit N-1.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="step-card glass-card">
+                    <div class="step-num">03</div>
+                    <h3 class="step-title">Génération Automatique</h3>
+                    <p class="step-text">Le classeur recalcule instantanément le <strong>Bilan Actif/Passif</strong>, le <strong>Compte de Résultat</strong> avec distinction des activités ordinaires (AO) et hors activités ordinaires (HAO), les <strong>SIG</strong>, et la <strong>CAF</strong> sans aucune ressaisie.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="step-card glass-card">
+                    <div class="step-num">04</div>
+                    <h3 class="step-title">Revue de Cycle & Conclusion</h3>
+                    <p class="step-text">Utilisez les fiches de revue dédiées (RevImo, RevStock...) pour valider vos contrôles d'audit, noter vos conclusions, vos ajustements de fin d'année et l'orientation finale de votre opinion.</p>
+                </div>
+            </div>
+            
+            <div class="guide-requirements glass-card">
+                <div class="req-title"><i class="fa-solid fa-laptop-code text-primary"></i> Prérequis Techniques & Matériels</div>
+                <div class="req-grid">
+                    <div class="req-item">
+                        <span class="req-label">Système & Logiciel</span>
+                        <span class="req-val">Microsoft Excel (2010 ou plus récent) sur Windows.</span>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-label">Configuration requise</span>
+                        <span class="req-val">Macros VBA activées obligatoirement à l'ouverture du classeur.</span>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-label">Performances recommandées</span>
+                        <span class="req-val">Minimum 4 Go de mémoire RAM pour la fluidité des 160 feuilles.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PCG to SYSCOHADA Conversion Table Section -->
+    <section class="section" id="correspondence">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Aide à la transition PCG → SYSCOHADA</h2>
+                <p class="section-desc">Vous utilisez habituellement le Plan Comptable Général (France) ? Voici les correspondances clés intégrées dans notre outil pour vous repérer.</p>
+            </div>
+            
+            <div class="table-wrapper glass-card">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Rubrique / Libellé PCG</th>
+                            <th class="text-center">Code PCG</th>
+                            <th>Libellé SYSCOHADA Révisé</th>
+                            <th class="text-center">Code SYSCOHADA</th>
+                            <th class="text-center">Note / Statut</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Réserve légale</td>
+                            <td class="code-badge text-center">1061</td>
+                            <td><strong>Réserve légale</strong></td>
+                            <td class="code-badge code-syscohada text-center">1041</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Changement de compte</td>
+                        </tr>
+                        <tr>
+                            <td>Résultat exceptionnel</td>
+                            <td class="code-badge text-center">67 / 77</td>
+                            <td><strong>Résultat HAO</strong> (Hors Activités Ordinaires)</td>
+                            <td class="code-badge code-syscohada text-center">81 – 89</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Cadre HAO strict</td>
+                        </tr>
+                        <tr>
+                            <td>Ventes de marchandises</td>
+                            <td class="code-badge text-center">707</td>
+                            <td><strong>Ventes de marchandises</strong></td>
+                            <td class="code-badge code-syscohada text-center">701</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Recodification</td>
+                        </tr>
+                        <tr>
+                            <td>Achats de marchandises</td>
+                            <td class="code-badge text-center">607</td>
+                            <td><strong>Achats de marchandises</strong></td>
+                            <td class="code-badge code-syscohada text-center">601</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Recodification</td>
+                        </tr>
+                        <tr>
+                            <td>Impôts et taxes</td>
+                            <td class="code-badge text-center">63</td>
+                            <td><strong>Impôts et taxes</strong></td>
+                            <td class="code-badge code-syscohada text-center">64</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Glissement de classe</td>
+                        </tr>
+                        <tr>
+                            <td>Charges de personnel</td>
+                            <td class="code-badge text-center">64</td>
+                            <td><strong>Charges de personnel</strong></td>
+                            <td class="code-badge code-syscohada text-center">66</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Glissement de classe</td>
+                        </tr>
+                        <tr>
+                            <td>Produits financiers</td>
+                            <td class="code-badge text-center">76</td>
+                            <td><strong>Revenus financiers</strong></td>
+                            <td class="code-badge code-syscohada text-center">77</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Renommé</td>
+                        </tr>
+                        <tr>
+                            <td>TVA déductible</td>
+                            <td class="code-badge text-center">4456</td>
+                            <td><strong>TVA déductible</strong></td>
+                            <td class="code-badge code-syscohada text-center">4425</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Changement compte tiers</td>
+                        </tr>
+                        <tr>
+                            <td>TVA collectée</td>
+                            <td class="code-badge text-center">4457</td>
+                            <td><strong>TVA collectée</strong></td>
+                            <td class="code-badge code-syscohada text-center">4421</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Changement compte tiers</td>
+                        </tr>
+                        <tr>
+                            <td>Charges constatées d'avance</td>
+                            <td class="code-badge text-center">486</td>
+                            <td><strong>Charges constatées d'avance</strong></td>
+                            <td class="code-badge code-syscohada text-center">476</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Recodification</td>
+                        </tr>
+                        <tr>
+                            <td>URSSAF</td>
+                            <td class="code-badge text-center">431-437</td>
+                            <td><strong>CNPS</strong> (Caisse Nationale de Prévoyance Sociale)</td>
+                            <td class="code-badge code-syscohada text-center">431</td>
+                            <td class="text-center text-muted">— Équivalent local</td>
+                        </tr>
+                        <tr>
+                            <td>Impôt sur les Sociétés (IS)</td>
+                            <td class="code-badge text-center">695</td>
+                            <td><strong>IS / IMF</strong> (Impôt Minimum Forfaitaire)</td>
+                            <td class="code-badge code-syscohada text-center">891 / 8912</td>
+                            <td class="text-center text-warning"><i class="fa-solid fa-triangle-exclamation"></i> Gestion IMF spécifique</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-alt" id="pricing">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Tarifs simples & transparents</h2>
+                <p class="section-desc">Un investissement rapidement amorti pour sécuriser et accélérer l'ensemble de vos missions d'audit financier.</p>
+            </div>
+            
+            <div class="pricing-wrapper">
+                <div class="pricing-card glass-card hover-lift highlighted">
+                    <div class="popular-tag">Offre Complète</div>
+                    <h3 class="pricing-tier">Licence Professionnelle Permanente</h3>
+                    <div class="price-container">
+                        <span class="price-amount">50 000 FCFA</span>
+                        <span class="price-period">Licence à vie</span>
+                    </div>
+                    <p class="price-converted">soit environ <strong>76,22 €</strong> / <strong>88,74 $</strong></p>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-circle-check text-success"></i> Classeur Excel Complet (Format <code>.xlsm</code>)</li>
+                        <li><i class="fa-solid fa-circle-check text-success"></i> Ruban d'onglets de navigation VBA personnalisés</li>
+                        <li><i class="fa-solid fa-circle-check text-success"></i> 160 Feuilles de travail interconnectées</li>
+                        <li><i class="fa-solid fa-circle-check text-success"></i> Fiche d'Utilisation Complète (formats PDF + Word)</li>
+                        <li><i class="fa-solid fa-circle-check text-success"></i> Support de base par mail et WhatsApp</li>
+                        <li><i class="fa-solid fa-circle-check text-success"></i> Aucune limitation du nombre de dossiers d'audit</li>
+                    </ul>
+                    
+                    <div class="pricing-cta-wrapper">
+                        <a href="#order" class="btn btn-lg btn-primary btn-block"><i class="fa-solid fa-cart-arrow-down"></i> Commander maintenant</a>
+                    </div>
+                    
+                    <div class="pricing-guarantees">
+                        <span><i class="fa-solid fa-clock-rotate-left"></i> Livraison immédiate après paiement</span>
+                        <span><i class="fa-solid fa-wallet"></i> Pas d'abonnement récurrent</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="section" id="order">
+        <div class="container order-grid">
+            <!-- Left Info Panel -->
+            <div class="order-info">
+                <h2 class="section-title">Passez votre Commande</h2>
+                <p class="section-desc">Remplissez le formulaire en ligne pour finaliser votre commande. Un conseiller prendra contact avec vous immédiatement pour l'envoi de l'outil et le règlement.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                        <div class="contact-info-text">
+                            <span class="contact-label">Téléphone / WhatsApp</span>
+                            <span class="contact-value"><a href="https://wa.me/237691650720" target="_blank" class="contact-link">+237 691650720</a></span>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                        <div class="contact-info-text">
+                            <span class="contact-label">Adresse e-mail direct</span>
+                            <span class="contact-value"><a href="mailto:adjoumbissi@gmail.com" class="contact-link">adjoumbissi@gmail.com</a></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="whatsapp-instant glass-card">
+                    <h3 class="whatsapp-title"><i class="fa-brands fa-whatsapp text-success"></i> Commande Instantanée WhatsApp</h3>
+                    <p class="whatsapp-desc">Si vous préférez, vous pouvez nous contacter directement sur WhatsApp pour finaliser la commande en 2 minutes.</p>
+                    <a id="whatsapp-direct-btn" href="https://wa.me/237691650720?text=Bonjour,%20je%20souhaite%20commander%20l'outil%20d'Audit%20Financier%20SYSCOHADA%20Excel%20au%20tarif%20de%2050%20000%20FCFA." target="_blank" class="btn btn-md btn-success btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Commander via WhatsApp</a>
+                </div>
+            </div>
+            
+            <!-- Right Form Panel -->
+            <div class="order-form-wrapper glass-card">
+                <!-- Using Web3Forms for serverless direct email to adjoumbissi@gmail.com -->
+                <!-- The user can replace the access key value when deploying -->
+                <form id="order-form" class="order-form">
+                    <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE">
+                    <input type="hidden" name="subject" value="Nouvelle Commande - Outil Audit Financier SYSCOHADA">
+                    <input type="hidden" name="to_email" value="adjoumbissi@gmail.com">
+                    
+                    <div class="form-group">
+                        <label for="name" class="form-label">Votre nom complet <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"><i class="fa-solid fa-user"></i></span>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Ex. Jean Dupont" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="profession" class="form-label">Votre profession / Entreprise <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"><i class="fa-solid fa-briefcase"></i></span>
+                            <input type="text" id="profession" name="profession" class="form-input" placeholder="Ex. Expert-Comptable / DAF" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">Votre adresse e-mail <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"><i class="fa-solid fa-envelope"></i></span>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="Ex. contact@cabinet.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message / Commentaire libre</label>
+                        <textarea id="message" name="message" class="form-textarea" placeholder="Indiquez vos besoins particuliers ou toute autre question..." rows="4"></textarea>
+                    </div>
+                    
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="consent" required>
+                        <label for="consent">J'accepte d'être recontacté(e) par téléphone ou par e-mail afin de finaliser le paiement et la livraison. <span class="required">*</span></label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-lg btn-primary btn-block btn-submit" id="submit-btn">
+                        <span class="btn-text">Envoyer ma commande</span>
+                        <span class="btn-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i> Envoi...</span>
+                    </button>
+                    
+                    <div class="form-status" id="form-status">
+                        <!-- Filled by JS -->
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Foire Aux Questions (FAQ)</h2>
+                <p class="section-desc">Retrouvez les réponses aux questions les plus couramment posées par nos utilisateurs.</p>
+            </div>
+            
+            <div class="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span class="faq-question">Comment activer les macros VBA indispensables au classeur ?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Lors de la première ouverture du fichier <code>Audit_SYSCOHADA_Revise.xlsm</code>, cliquez sur le bouton <strong>"Activer le contenu"</strong> qui apparaît dans la barre jaune d'alerte Excel en haut de votre écran. Si la barre n'apparaît pas, vérifiez vos paramètres Excel dans <em>Fichier > Options > Centre de gestion de la confidentialité > Paramètres des macros > Activer toutes les macros</em>.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span class="faq-question">Pourquoi les états financiers affichent-ils des zéros ou des erreurs ?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Cela signifie généralement que la balance générale n'a pas encore été importée, ou que les numéros de comptes de votre balance ne respectent pas le plan comptable OHADA de l'outil (Classes 1 à 8, numéros bruts sans espaces ni tirets). Vérifiez que les comptes sont collés à partir de la colonne D dans la feuille Balance.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span class="faq-question">Puis-je utiliser cet outil pour auditer plusieurs entités/sociétés ?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-content">
+                        <p><strong>Oui, absolument.</strong> Il vous suffit de conserver un classeur vierge de référence (modèle), puis de créer une copie propre (dupliquer le fichier) pour chaque nouveau dossier client ou exercice. Les données saisies dans les fiches de garde et les balances sont indépendantes par fichier.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span class="faq-question">Que faire si le total de l'Actif ne correspond pas au total du Passif du Bilan ?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Vérifiez en premier lieu que la balance importée est parfaitement équilibrée (Total Débit = Total Crédit). Si la balance est équilibrée, l'écart provient très probablement d'un nouveau compte comptable créé dans votre balance et qui n'est pas lié ou mappé dans les formules automatiques (SUMIF) du Bilan Actif ou Passif. La cellule de contrôle de cohérence vous indiquera précisément où se situe l'écart.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span class="faq-question">L'outil fonctionne-t-il sur Google Sheets ou sous MacOS ?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-content">
+                        <p>L'outil est optimisé exclusivement pour <strong>Microsoft Excel sur Windows</strong>. Les macros VBA complexes, le ruban personnalisé intégré d'onglets de navigation et certaines formules financières avancées ne sont pas prises en charge par LibreOffice, Google Sheets ni Excel pour Mac (les versions Mac ont des limitations sur l'exécution des macros de navigation).</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span class="faq-question">Comment sauvegarder le fichier de travail sans altérer son fonctionnement ?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Vous devez toujours enregistrer le fichier sous l'extension d'origine <strong>.xlsm</strong> (Classeur prenant en charge les macros). Ne l'enregistrez jamais au format standard <code>.xlsx</code>, sous peine de supprimer définitivement tout le code VBA de navigation et les fonctionnalités dynamiques de l'outil.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#hero" class="logo logo-white">
+                    <span class="logo-icon"><i class="fa-solid fa-calculator-combined"></i></span>
+                    <span class="logo-text">SYSCOHADA<span>Audit</span></span>
+                </a>
+                <p class="footer-desc">Solution professionnelle et automatisée d'audit financier sur Excel, conforme aux normes de l'acte uniforme de l'espace OHADA.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Plan du Site</h4>
+                <ul>
+                    <li><a href="#features">Avantages</a></li>
+                    <li><a href="#cycles">Cycles d'Audit</a></li>
+                    <li><a href="#guide">Guide pratique</a></li>
+                    <li><a href="#correspondence">Transition PCG</a></li>
+                    <li><a href="#pricing">Tarifs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Contact Direct</h4>
+                <p><i class="fa-solid fa-phone text-primary"></i> +237 691650720</p>
+                <p><i class="fa-solid fa-envelope text-primary"></i> adjoumbissi@gmail.com</p>
+                <p><i class="fa-solid fa-location-dot text-primary"></i> Espace OHADA - Douala / Yaoundé, Cameroun</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container bottom-container">
+                <p class="copyright">&copy; 2026 SYSCOHADA Audit Tool. Tous droits réservés.</p>
+                <div class="footer-socials">
+                    <a href="https://wa.me/237691650720" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:adjoumbissi@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
